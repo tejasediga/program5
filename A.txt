@@ -1,1 +1,2 @@
 this is line 1 in file A
+This is line 2 in file A
